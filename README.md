@@ -27,52 +27,7 @@ and checks it with **evidence** from logs, `/metrics` and benchmarks.
 The flags are grouped by the part of the engine they control. The § column points to the notebook
 section that uses or explains the flag (where there is one).
 
-```mermaid
-mindmap
-  root((vllm serve))
-    Model and precision
-      --model
-      --dtype
-      --quantization
-      --max-model-len
-      --trust-remote-code
-      --served-model-name
-    Memory and KV cache
-      --gpu-memory-utilization
-      --kv-cache-dtype
-      --block-size
-      --num-gpu-blocks-override
-      --enable-prefix-caching
-      --swap-space
-      --cpu-offload-gb
-    Scheduler and batching
-      --max-num-seqs
-      --max-num-batched-tokens
-      --enable-chunked-prefill
-      --scheduling-policy
-    Execution and compilation
-      --enforce-eager
-      --compilation-config
-      --seed
-    Parallelism
-      --tensor-parallel-size
-      --pipeline-parallel-size
-      --data-parallel-size
-      --enable-expert-parallel
-      --distributed-executor-backend
-    Advanced decoding and KV
-      --speculative-config
-      --kv-transfer-config
-      --enable-lora
-      --max-loras
-    API server
-      --host / --port
-      --api-key
-      --chat-template
-      --enable-auto-tool-choice
-      --tool-call-parser
-      --disable-uvicorn-access-log
-```
+![Mind map of important vllm serve flags](images/mind-map.png)
 
 ### Model and precision
 
